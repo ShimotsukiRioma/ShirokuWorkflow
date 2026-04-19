@@ -1,0 +1,30 @@
+﻿<Application x:Class="ShirokuWorkflow.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ShirokuWorkflow.ViewModels"
+             xmlns:views="clr-namespace:ShirokuWorkflow.Views"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+
+        <DataTemplate DataType="{x:Type vm:SpaceModuleViewModel}">
+            <views:SpaceModuleView />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:ListeeModuleViewModel}">
+            <views:ListeeModuleView />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:TimeOnModuleViewModel}">
+            <views:TimeOnModuleView />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:ListeeWidgetViewModel}">
+            <views:ListeeWidgetView />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:TimeOnWidgetViewModel}">
+            <views:TimeOnWidgetView />
+        </DataTemplate>
+
+    </Application.Resources>
+</Application>
